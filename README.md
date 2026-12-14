@@ -6,9 +6,9 @@ I’m a systems engineer and security researcher from Medinipur, West Bengal. I 
 
 <img src="./assets/lab-banner.svg" alt="Sayan Mahata’s lab: source code flows through a compiler to native x86-64 output." width="100%" />
 
-[Workbench](#what-happens-after-hello-world) · [Research](#three-other-questions-im-working-on) · [Toolkit](#the-toolkit) · [Activity](#github-activity) · [Contact](#work-with-me)
+[Workbench](#sayanox-from-source-to-native-code) · [Research](#three-other-questions-im-working-on) · [Toolkit](#the-toolkit) · [Activity](#github-activity) · [Contact](#work-with-me)
 
-## What happens after Hello World?
+## Sayanox: from source to native code
 
 ```sayanox
 hold name = "Sayanox"
@@ -16,7 +16,15 @@ show "Hello"
 show name
 ```
 
-That’s a program in **Sayanox**, a systems language I built. The part I’m most proud of is the compiler: it can compile its own source. Starting from a seed compiler, the bootstrap runs through three generations. Sayanox can also compile ahead of time to native x86-64, and has offline packages and a growing standard library.
+That’s a program in **Sayanox**, a systems language I built. The part I’m most proud of is the compiler: it can compile its own source. The goal is to keep `.sa` source readable without hiding how a program becomes machine code.
+
+| Under the hood | What it means |
+| :--- | :--- |
+| **Self-hosting** | The compiler is written in Sayanox. The bootstrap builds successive compiler generations so you can follow how it rebuilds itself. |
+| **Native AOT** | On x86-64 Linux, the native backend generates machine code ahead of time. |
+| **Tooling** | The `sx` driver runs build and test targets. The formatter and package manager are written in Sayanox, and packages can be managed offline. |
+
+Sayanox is **in active development**. See [project status](https://github.com/sayan9168/sayanox/blob/main/docs/STATUS.md) for what’s supported today and [bootstrap provenance](https://github.com/sayan9168/sayanox/blob/main/bootstrap/README.md) for the binaries the build starts from.
 
 **[Read the source ↗](https://github.com/sayan9168/sayanox)** &nbsp; · &nbsp; [Try another example ↗](https://github.com/sayan9168/sayanox/tree/main/examples)
 
