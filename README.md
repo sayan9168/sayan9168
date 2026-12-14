@@ -6,6 +6,8 @@ I’m a systems engineer and security researcher from Medinipur, West Bengal. I 
 
 <img src="./assets/lab-banner.svg" alt="Sayan Mahata’s lab: source code flows through a compiler to native x86-64 output." width="100%" />
 
+[Workbench](#what-happens-after-hello-world) · [Research](#three-other-questions-im-working-on) · [Toolkit](#the-toolkit) · [Activity](#github-activity) · [Contact](#work-with-me)
+
 ## What happens after Hello World?
 
 ```sayanox
@@ -17,6 +19,9 @@ show name
 That’s a program in **Sayanox**, a systems language I built. The part I’m most proud of is the compiler: it can compile its own source. Starting from a seed compiler, the bootstrap runs through three generations. Sayanox can also compile ahead of time to native x86-64, and has offline packages and a growing standard library.
 
 **[Read the source ↗](https://github.com/sayan9168/sayanox)** &nbsp; · &nbsp; [Try another example ↗](https://github.com/sayan9168/sayanox/tree/main/examples)
+
+[![Compiler CI](https://github.com/sayan9168/sayanox/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sayan9168/sayanox/actions/workflows/ci.yml)
+[![Full bootstrap](https://github.com/sayan9168/sayanox/actions/workflows/full-bootstrap.yml/badge.svg?branch=main)](https://github.com/sayan9168/sayanox/actions/workflows/full-bootstrap.yml)
 
 <details>
 <summary>Look inside the bootstrap</summary>
@@ -40,6 +45,27 @@ A mathematical framework with a companion Python package and a Zenodo DOI.
 
 [See all repositories ↗](https://github.com/sayan9168?tab=repositories)
 
+## The toolkit
+
+| When I’m working on… | Tools I reach for |
+| :--- | :--- |
+| Native code and compiler internals | C, Rust, assembly, Sayanox |
+| Research prototypes and interfaces | Python, TypeScript |
+| Reverse engineering and network analysis | Ghidra, Wireshark |
+| Packaging and automation | Docker, GitHub Actions |
+
+## How the projects fit together
+
+<img src="./assets/systems-map.svg" alt="A map connecting compiler design, systems engineering, security research, and intelligence tooling." width="100%" />
+
+**One thread runs through the work:** make the hidden parts visible. In a compiler, that means tracing how source turns into machine code. In security research, it means understanding which layer enforces a boundary. In OSINT, it means making relationships visible enough to investigate.
+
+## GitHub activity
+
+<a href="https://github.com/sayan9168?tab=repositories"><img src="https://github-readme-activity-graph.vercel.app/graph?username=sayan9168&amp;bg_color=09121e&amp;color=62f1de&amp;line=aa9dff&amp;point=f4f7ff&amp;area=true&amp;hide_border=true" alt="Sayan’s recent GitHub contribution activity" width="100%" /></a>
+
+[View repositories and recent work ↗](https://github.com/sayan9168?tab=repositories)
+
 ## Work with me
 
 I’m open to systems and compiler engineering roles, product security work, and research collaborations. If you’re working on a compiler backend, a low-level security problem, or a tool that makes complex data easier to explore, **[send me a note](mailto:sm6881164@gmail.com)**.
@@ -47,7 +73,7 @@ I’m open to systems and compiler engineering roles, product security work, and
 ---
 
 <details>
-<summary>Open the cyberpunk concept gallery</summary>
+<summary>Open the visual archive · cyberpunk, project orbit, and 3D studies</summary>
 <br />
 <img src="./assets/profile-hero.svg" alt="Fictional systems-architect avatar surrounded by cyberpunk holograms." width="100%" />
 <img src="./assets/project-universe.svg" alt="Illustrated orbital map of Sayanox and related projects." width="100%" />
